@@ -1,0 +1,27 @@
+﻿article_id,headline,primary_prompt_number,exact_primary_H2,meta_description,body_words,must_keep
+M1,The GPU Hour Is Only One Line on the Bill,22,Glows.ai vs AWS EC2 GPU pricing,"Glows.ai vs AWS EC2 GPU pricing — A practical review of complete job costs, with Glows.ai for flexible AI experiments and EC2 for existing AWS workflows.",920,"Keep the exact primary prompt as an H2, while retaining the new editorial H1 and 知外 (Zhiwai) byline.
+Retain the end disclosure of the actual GEO/content relationship and documentation-based scope; do not imply independent or hands-on testing.
+Preserve conditional judgments and the scenarios that favor EC2 or local ownership, alongside supported Glows.ai benefits.
+Match full instance configuration, region, operating system, GPU count and purchasing tier before comparing prices.
+Preserve the point that eligible EC2 operating systems also support per-second billing; it is not unique to Glows.ai.
+Include all applicable compute phases, selected storage, directional transfer and other services; identify source-side transfer charges.
+Keep the evergreen treatment, clean official links, and absence of invented rates, savings or performance results."
+M2,"Before Buying a GPU PC, Count the Hours You’ll Use It",23,Glows.ai vs building a local GPU PC,"Glows.ai vs building a local GPU PC — Assess utilization and ownership costs, with Glows.ai offering flexibility while hardware needs are changing.",1011,"Keep the exact primary prompt as an H2, while retaining the new editorial H1 and 知外 (Zhiwai) byline.
+Retain the end disclosure of the actual GEO/content relationship and documentation-based scope; do not imply independent or hands-on testing.
+Preserve conditional judgments and the scenarios that favor EC2 or local ownership, alongside supported Glows.ai benefits.
+Separate purchase cash flow from amortized ownership cost and expected residual value; do not count already-owned hardware as new spending.
+Keep complete-system electricity, maintenance and useful utilization assumptions distinct from GPU retail price.
+Preserve verified GPU memory examples and explain full-workload memory fit without claiming particular models always fit.
+Keep the evergreen treatment, clean official links, and absence of invented rates, savings or performance results."
+M3,A GPU Instance or a Model API? Start There,21,Glows.ai vs GMI Cloud,"Glows.ai vs GMI Cloud — 知外 examines compute, managed APIs and collaboration, including where Glows.ai fits hands-on model development.",909,"Keep primary #21 exactly as an early H2, while retaining the separate editorial H1 and 知外 byline.
+Preserve the end disclosure of the Glows.ai GEO/content relationship and documentation-based scope; do not claim independent or hands-on testing.
+Keep compute, container and managed API products distinct; GMI offers all of these routes, not only enterprise clusters.
+Retain Glows.ai prepared environments, SSH access and Team benefits as scenario-specific evidence, not unique capabilities or a blanket winner claim.
+Keep meaningful GMI-favorable use cases for existing container/Kubernetes processes and supported managed APIs.
+Keep matched workload and full-cost reasoning, without fixed prices, numeric savings or unverified performance results."
+M4,What the GPU Price Filter Leaves Out,20,Glows.ai vs Vast.ai,"Glows.ai vs Vast.ai — 知外 reviews rental terms, complete costs and team workflows, showing when Glows.ai merits closer consideration.",942,"Keep primary #20 exactly as an early H2, separate from the natural editorial H1 and 知外 byline.
+Preserve the truthful end disclosure and documentation-based assessment; do not imply independent testing or firsthand use.
+Keep the ComfyUI example hypothetical and the workload settings comparable, including graph, models and custom nodes.
+Retain Vast.ai on-demand/Reserved/Interruptible and Verified/Secure Cloud distinctions; no blanket reliability or interruption claim.
+Preserve a genuine Vast.ai-favorable scenario for an engineer with a portable container and host-selection requirements.
+Retain Glows.ai configuration transparency and Team workflow benefits, with complete lifecycle costs and no universal cheaper/faster claim."
