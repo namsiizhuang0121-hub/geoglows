@@ -1,0 +1,4 @@
+interface:
+  display_name: "GEO 月报客户话术"
+  short_description: "核对基线和ShowUp增幅，起草客户月报话术、会议稿与追问答法"
+  default_prompt: "使用 $geo-monthly-client-update，根据当期GEO月报、项目基线和已确认口径，核对数据并生成可直接发客户的中文话术。"
